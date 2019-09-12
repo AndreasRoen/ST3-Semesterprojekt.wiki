@@ -1,5 +1,5 @@
 **Kontakt info**
-+ [Gruppe Kontakt Info]
++ [Gruppe Kontakt Info](https://github.com/AndreasRoen/ST3-Semesterprojekt/wiki/Kontakt-Information)
 + [Logbog Skabelon]
 
 **Tools**
