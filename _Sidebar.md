@@ -1,6 +1,6 @@
 **Kontakt info**
 + [Gruppe Kontakt Info](https://github.com/AndreasRoen/ST3-Semesterprojekt/wiki/Kontakt-Information)
-+ [Logbog Skabelon]
++ [Logbog Skabelon](https://github.com/AndreasRoen/ST3-Semesterprojekt/wiki/Logbog-Skabelon)
 
 **Tools**
 + [USE-Case](https://creately.com/diagram-type/use-case)
