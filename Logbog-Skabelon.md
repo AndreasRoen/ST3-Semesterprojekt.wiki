@@ -1,16 +1,11 @@
-**Referat template:**
+`**Referanten:**`
 
-**Referanten:**
+`**Dato:**`
 
-**Dato:**
+`**Sted:**`
 
-**Sted:**
+`**Tilstede:**`
 
-Lokale ø22-508-1
-**Tilstede:**
+`**Resume af møde:**`
 
-**Resume af møde:**
-
-**Action points:**
-
-**Næste Mødetid:**
+`**Næste Mødetid:**`
