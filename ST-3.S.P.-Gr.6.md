@@ -1,7 +1,7 @@
 Welcome to the ST3-Semesterprojekt wiki!
 
-Group members:                                        Group emails:
-Signe Thuesen Pedersen                 -              siped18@student.sdu.dk
+Group members:                                        Group emails:<br/>
+Signe Thuesen Pedersen                 -              siped18@student.sdu.dk<br/>
 Frederik Haagensen                     -              frhaa18@student.sdu.dk
 Timmy Mikael Christensen               -              timch15@student.sdu.dk
 Nikolaos Pattelakis                    -              nipat10@student.sdu.dk
