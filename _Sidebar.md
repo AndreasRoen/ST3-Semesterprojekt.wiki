@@ -17,4 +17,5 @@
 + [16-09-2019](https://github.com/AndreasRoen/ST3-Semesterprojekt/wiki/Dagsorden-for-16.09.2019)
 
 **Logbog**
-+ [12/09-2019](https://github.com/AndreasRoen/ST3-Semesterprojekt/wiki/Logbog-12-09-2019)
++ [12-09-2019](https://github.com/AndreasRoen/ST3-Semesterprojekt/wiki/Logbog-12-09-2019)
++ [16-09-2019](https://github.com/AndreasRoen/ST3-Semesterprojekt/wiki/Logbog-16-09-2019)
