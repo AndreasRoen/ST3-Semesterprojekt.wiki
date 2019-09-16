@@ -1,4 +1,4 @@
-# Welcome to the ST3-Semesterprojekt wiki!
+# Welcome to the Group 6's wiki!
 
 ## Group members - Group emails:<br/>
 Signe Thuesen Pedersen                 -              siped18@student.sdu.dk<br/>
