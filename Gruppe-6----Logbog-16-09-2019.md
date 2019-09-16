@@ -20,6 +20,7 @@ Andreas, Kenneth, Timmy, Signe, Frederik og Kasper
 * The development process is important to document (Scrum) 
 
 * We will get more technical info on Thursday.
+* Sune will look into clarifying what the Objectives section should contain.
 
 **Næste Mødetid:**
 * Torsdag 19-09-2019 - Kl 12 - Møder i klassen
