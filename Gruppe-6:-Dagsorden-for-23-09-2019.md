@@ -7,6 +7,7 @@
 **Forberedelse:**
 * Installere UaExpert
 * (Optional) Lave nogle usecases
+* Kig på OPC UA (bruger vi Milo eller hvad)
 
 **Vejledermøde**
 * Tid: 10:00
