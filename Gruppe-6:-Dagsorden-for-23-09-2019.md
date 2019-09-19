@@ -15,5 +15,6 @@
 **Dagsorden:**
 * Skal vi bruge html eksemplen som frontend, eller skal vi lave vores egen?
 * Physical hierarchy (3.2.5 i projektoplægget) hvor vigtig er det?
+* Lave Functional /non-functional krav færdig.
 * Lave usecases færdig
 
