@@ -2,18 +2,18 @@
 
 * Dato: 23.09.2019
 * Tid: 08:15
-* Sted: ø27-507-2
+* Sted: TEK Projektrum 1.004 Ø31-508a-2
 
-**Dagsorden:**
-* Projekt grundlag
-* Øl produktions-system
+**Forberedelse:**
+* Installere UaExpert
+* (Optional) Lave nogle usecases
 
 **Vejledermøde**
 * Tid: 10:00
 * Sted:  ø8-700b-1
 
 **Dagsorden:**
-* Projekt grundlag
-* Øl produktionssystem
-* PackML
-* Mundtlig eksamen, Dansk eller Engelsk?
+* Skal vi bruge html eksemplen som frontend, eller skal vi lave vores egen?
+* Physical hierarchy (3.2.5 i projektoplægget) hvor vigtig er det?
+* Lave usecases færdig
+
