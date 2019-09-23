@@ -12,6 +12,7 @@
 + [Vejlederaftale](https://docs.google.com/document/d/13EQo7AD6F092Rih0h82mbTUnJEHWzPB0L3wkGcx7zEU/edit)
 + [Samarbejdsaftale](https://docs.google.com/document/d/1qsj06iJdTpBSBi7V4ocWuYw2z_kMKhHd5tZ-5flDe4s/edit#heading=h.7g9jiqmitlq)
 + [Projektforslag](https://docs.google.com/document/d/1eAKlG4cWMRXIhg4LKz5CP2R2t40thNyHpCB-QjCqxbc/edit#heading=h.7kipdsvzzpaz)
++ [project foundation](https://docs.google.com/document/d/1KW4AN_y_AvHDb1WPtThvOxNP-xs8xPiBWQdWPHKNiIc/edit#heading=h.xwkdddkahdk8)
 
 **Dagsorden:**
 + [16-09-2019](https://github.com/AndreasRoen/ST3-Semesterprojekt/wiki/Gruppe-6:-Dagsorden-for-16.09.2019)
