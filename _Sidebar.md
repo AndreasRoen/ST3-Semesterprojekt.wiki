@@ -7,6 +7,7 @@
 
 **Aftaler og Afleveringer**
 + [Google Drev](https://drive.google.com/drive/folders/1ghFjjwNnPM5E4WoRm2KwD97v7vBkfMal)
++ [Tidsplan](https://docs.google.com/spreadsheets/d/1hgao0GlMZoXOqd7L6Ej-5V6nzBmUCOrrAF-ewQW10T8/edit#gid=0)
 + [Semester Handbook](https://drive.google.com/file/d/1rWXKQoLh5x1dYU1jqOliT4eHu7udmcf3/view)
 + [Beer-Production.pdf](https://drive.google.com/file/d/1gW1IVmwSPFKN2j-EPnxVBiXCpTD8kEXf/view)
 + [Vejlederaftale](https://docs.google.com/document/d/13EQo7AD6F092Rih0h82mbTUnJEHWzPB0L3wkGcx7zEU/edit)
