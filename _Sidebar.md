@@ -4,6 +4,7 @@
 
 **Tools**
 + [USE-Case](https://creately.com/diagram-type/use-case)
++ [LucidCharts](https://www.lucidchart.com/invitations/accept/6f893351-f65a-4612-9bc2-8a9469e699e1)
 
 **Aftaler og Afleveringer**
 + [Google Drev](https://drive.google.com/drive/folders/1ghFjjwNnPM5E4WoRm2KwD97v7vBkfMal)
