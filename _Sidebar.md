@@ -31,3 +31,6 @@
 + [07-10-2019](https://github.com/AndreasRoen/ST3-Semesterprojekt/wiki/Logbog-07-10-2019)
 + [21-10-2019](https://github.com/AndreasRoen/ST3-Semesterprojekt/wiki/logbog-21-10-2019)
 + [22-10-2019](https://github.com/AndreasRoen/ST3-Semesterprojekt/wiki/logbog-22-10-2019)
++ [23-10-2019](https://github.com/AndreasRoen/ST3-Semesterprojekt/wiki/logbog-23-10-2019)
++ [24-10-2019](https://github.com/AndreasRoen/ST3-Semesterprojekt/wiki/logbog-24-10-2019)
++ [25-10-2019](https://github.com/AndreasRoen/ST3-Semesterprojekt/wiki/logbog-25-10-2019)
