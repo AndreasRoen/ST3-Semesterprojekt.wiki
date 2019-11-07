@@ -1,11 +1,36 @@
-`**Referanten:**`
+*## Logbog DD/MM-2019*
 
-`**Dato:**`
+*### Referanten:*
 
-`**Sted:**`
+* 
 
-`**Tilstede:**`
+*### Dato:*
 
-`**Resume af møde:**`
+* 
 
-`**Næste Mødetid:**`
+*### Sted:*
+
+* 
+
+*### Tilstede:*
+
+*Kenneth, Frederik, Kasper, Andreas, Mads, Timmy, Niko, Signe*
+
+*### Dagsorden*
+
+
+
+
+
+*### Resume af møde:*
+
+
+
+
+*## Næste Mødetid:*
+*#### Dato* 
+ 
+
+*#### Lokale*
+
+*#### Agenda*
