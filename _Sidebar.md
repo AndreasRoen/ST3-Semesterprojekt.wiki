@@ -24,7 +24,7 @@
 **Logbog**
 + [12-09-2019](https://github.com/AndreasRoen/ST3-Semesterprojekt/wiki/Gruppe-6:-Logbog-12-09-2019)
 + [16-09-2019](https://github.com/AndreasRoen/ST3-Semesterprojekt/wiki/Gruppe-6:-Logbog-16-09-2019)
-+ [23-09-2019](https://github.com/AndreasRoen/ST3-Semesterprojekt/wiki/Logbog-23-05-2019)
++ [23-09-2019](https://github.com/AndreasRoen/ST3-Semesterprojekt/wiki/Logbog-23-09-2019)
 + [26-09-2019](https://github.com/AndreasRoen/ST3-Semesterprojekt/wiki/Referat-26-09-2019)
 + [30-09-2019](https://github.com/AndreasRoen/ST3-Semesterprojekt/wiki/Logbog-30-09-2019)
 + [04-10-2019](https://github.com/AndreasRoen/ST3-Semesterprojekt/wiki/logbog-04-10-2019)
