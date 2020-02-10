@@ -1,4 +1,4 @@
-# Welcome to the Group 6's wiki!
+# Welcome to the Group 2's wiki!
 
 ## Group members - Group emails:<br/>
 Signe Thuesen Pedersen                 -              siped18@student.sdu.dk<br/>
@@ -7,7 +7,6 @@ Timmy Mikael Christensen               -              timch15@student.sdu.dk<br/
 Nikolaos Pattelakis                    -              nipat10@student.sdu.dk<br/>
 Kasper Sebastiampillai                 -              kaseb18@student.sdu.dk<br/>
 Kenneth Michael  Haahr                 -              kehaa18@student.sdu.dk<br/>
-Andreas Malte Røn                      -              andrn12@student.sdu.dk<br/>
 
 ## Group Supervisor:                   -              Supervisor email:<br/>
-Ying Qu                                -              TBA<br/>
+Ying Qu                                -              yqu@mmmi.sdu.dk
