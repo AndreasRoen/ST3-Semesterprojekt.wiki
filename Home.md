@@ -9,5 +9,5 @@ Kasper Sebastiampillai                 -              kaseb18@student.sdu.dk<br/
 Kenneth Michael  Haahr                 -              kehaa18@student.sdu.dk<br/>
 Andreas Malte Røn                      -              andrn12@student.sdu.dk<br/>
 
-## Group Supervisor:                      -              Supervisor email:<br/>
-Sune Chung Jepsen                      -              sune@mmmi.sdu.dk<br/>
+## Group Supervisor:                   -              Supervisor email:<br/>
+Ying Qu                                -              TBA<br/>
